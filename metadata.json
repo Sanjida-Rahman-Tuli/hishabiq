@@ -1,0 +1,6 @@
+{
+  "name": "HishabIQ",
+  "description": "AI-powered business decision intelligence platform for small retailers and distributors in Bangladesh.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
